@@ -2614,8 +2614,8 @@
           "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex"
         },
         "inflow_exchanges": {
-          "3JZq4atUahhuA9rLhXLMhhTo133J9rF97j": "Bitfinex",
-          "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex"
+          "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex",
+          "3JZq4atUahhuA9rLhXLMhhTo133J9rF97j": "Bitfinex"
         }
       }
     },
@@ -101793,8 +101793,8 @@
     }
   ],
   "metadata": {
-    "last_collection": "2026-11-29T00:04:16.792690",
-    "total_collections": 6889,
+    "last_collection": "2026-11-29T07:14:24.545066",
+    "total_collections": 6890,
     "last_collection_found_new": 0
   }
 }
