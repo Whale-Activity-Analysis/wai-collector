@@ -1,6 +1,68 @@
 {
   "whale_transactions": [
     {
+      "txid": "1b7d371a1f7e1cf41827a4a07c121da09142b64164bd0d84d0e9f900730f9258",
+      "value_btc": 4660.0,
+      "fee_btc": 4.4e-05,
+      "timestamp": "2026-11-30T03:45:01",
+      "vin_addresses": [
+        {
+          "address": "3G1ge5du7Luz2Xn4yACtBV9gg5pd9qpN1P",
+          "value": 4659.99972
+        },
+        {
+          "address": "3G1ge5du7Luz2Xn4yACtBV9gg5pd9qpN1P",
+          "value": 0.00028
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "37jQkmAoaJQvYaTvSKVo43g5ceAfsDs7op",
+          "value": 4659.99975
+        },
+        {
+          "address": "3G1ge5du7Luz2Xn4yACtBV9gg5pd9qpN1P",
+          "value": 0.0002062
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
+      "txid": "8d14a4b9bf670dfa8b8c40036030d7369aa1532f4850246f635e68825b04f291",
+      "value_btc": 233.3,
+      "fee_btc": 0.000159,
+      "timestamp": "2026-11-30T02:19:27",
+      "vin_addresses": [
+        {
+          "address": "339eE2Psesw6UbEuHU1sZfnvVCtLA6DpLd",
+          "value": 70.2
+        },
+        {
+          "address": "339eE2Psesw6UbEuHU1sZfnvVCtLA6DpLd",
+          "value": 38.299985
+        },
+        {
+          "address": "339eE2Psesw6UbEuHU1sZfnvVCtLA6DpLd",
+          "value": 71.999985
+        },
+        {
+          "address": "339eE2Psesw6UbEuHU1sZfnvVCtLA6DpLd",
+          "value": 52.79997
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "3CdVzfAe6Aw9K4oSPYXC7BR1xLxCPkxAUs",
+          "value": 1.30418825
+        },
+        {
+          "address": "324H9uyTV9bPgAVgmdJNxPKKKZmowk5CYq",
+          "value": 231.995593
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
       "txid": "1ab164075474eaacda9b7bfc6366ab5774840d3e771c4f84bb1217ee36b4dfa3",
       "value_btc": 867.47,
       "fee_btc": 8e-06,
@@ -13272,8 +13334,8 @@
           "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate"
         },
         "inflow_exchanges": {
-          "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate",
-          "1G47mSr3oANXMafVrR8UC4pzV7FEAzo3r9": "Gate"
+          "1G47mSr3oANXMafVrR8UC4pzV7FEAzo3r9": "Gate",
+          "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate"
         }
       }
     },
@@ -101870,8 +101932,8 @@
     }
   ],
   "metadata": {
-    "last_collection": "2026-11-29T22:46:55.895152",
-    "total_collections": 6892,
+    "last_collection": "2026-11-30T03:46:24.793027",
+    "total_collections": 6893,
     "last_collection_found_new": 2
   }
 }
