@@ -1,6 +1,37 @@
 {
   "whale_transactions": [
     {
+      "txid": "cd3cb2aaac07e2c5fe19f4be7a7d5bb61212dd0beb076f9d5eff8c708d5d0e59",
+      "value_btc": 230.8,
+      "fee_btc": 0.000124,
+      "timestamp": "2026-12-04T09:24:05",
+      "vin_addresses": [
+        {
+          "address": "3CdVzfAe6Aw9K4oSPYXC7BR1xLxCPkxAUs",
+          "value": 209.56319006
+        },
+        {
+          "address": "3CdVzfAe6Aw9K4oSPYXC7BR1xLxCPkxAUs",
+          "value": 184.15174416
+        },
+        {
+          "address": "3CdVzfAe6Aw9K4oSPYXC7BR1xLxCPkxAUs",
+          "value": 37.99981125
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "3CdVzfAe6Aw9K4oSPYXC7BR1xLxCPkxAUs",
+          "value": 200.91689288
+        },
+        {
+          "address": "324H9uyTV9bPgAVgmdJNxPKKKZmowk5CYq",
+          "value": 230.79772884
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
       "txid": "fbdff753639cf2a9d4c106c8ae95364e7520631a9e99dba1d3a4a40f822b5c87",
       "value_btc": 257.12,
       "fee_btc": 8e-05,
@@ -2940,8 +2971,8 @@
           "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex"
         },
         "inflow_exchanges": {
-          "3JZq4atUahhuA9rLhXLMhhTo133J9rF97j": "Bitfinex",
-          "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex"
+          "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex",
+          "3JZq4atUahhuA9rLhXLMhhTo133J9rF97j": "Bitfinex"
         }
       }
     },
@@ -13521,8 +13552,8 @@
           "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate"
         },
         "inflow_exchanges": {
-          "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate",
-          "1G47mSr3oANXMafVrR8UC4pzV7FEAzo3r9": "Gate"
+          "1G47mSr3oANXMafVrR8UC4pzV7FEAzo3r9": "Gate",
+          "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate"
         }
       }
     },
@@ -102119,8 +102150,8 @@
     }
   ],
   "metadata": {
-    "last_collection": "2026-12-03T19:57:39.741252",
-    "total_collections": 6898,
-    "last_collection_found_new": 4
+    "last_collection": "2026-12-04T10:10:15.713374",
+    "total_collections": 6899,
+    "last_collection_found_new": 1
   }
 }
