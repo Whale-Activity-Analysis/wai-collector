@@ -1,6 +1,68 @@
 {
   "whale_transactions": [
     {
+      "txid": "b67f73b3e77b461e87ac8e734614573b502e2e2298784c086c5741648478059b",
+      "value_btc": 1796.0,
+      "fee_btc": 0.000204,
+      "timestamp": "2026-12-08T22:44:39",
+      "vin_addresses": [
+        {
+          "address": "bc1qjmvj2ltygr3zpkvv8s30w5d6qgf3k4cyeqtjv8taalrdwn6a0e4sk67gjk",
+          "value": 897.9997667
+        },
+        {
+          "address": "bc1q6yrwrs3w8qcct8ytamwl3s66xzu797l0zpkmp0q3r4t0qepu95cqg76wkr",
+          "value": 897.9997667
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "bc1q4yxpjgt3xztjnd236gwd7eh3gnj5f2jeu64699tay88uyd5cumwqu7snrt",
+          "value": 500.0
+        },
+        {
+          "address": "bc1qgy7ergqnvl595thnf3nx7yetyelppne3q4ktyt07xcdxr54weamqf3790t",
+          "value": 500.0
+        },
+        {
+          "address": "bc1qjs474jtjefk30p4srrh6egy4zzkt90mxtq6trmq87v6zma9ksktsy8wjzm",
+          "value": 795.9993294
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
+      "txid": "6fedba9161564dfec69998dcc56e2e16cba86c3de81e61fd77d1ca568ec7bd18",
+      "value_btc": 1796.0,
+      "fee_btc": 0.000204,
+      "timestamp": "2026-12-08T22:44:39",
+      "vin_addresses": [
+        {
+          "address": "bc1qttcuaxmhuz2t3zvnkc8nqs7czv7zs8a404udzcu4t9ksauq62a0s9r5duk",
+          "value": 897.9997667
+        },
+        {
+          "address": "bc1qc29cpfyp3krazy647nuehe8udttvmr0e4tktmkmrewjtgymaezcscedjtf",
+          "value": 897.9997667
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "bc1qexyjanz8gtwnyn50dvad85a2jywknkc63sp4ufv25tzrm3t98mcqrqsmmx",
+          "value": 500.0
+        },
+        {
+          "address": "bc1qk87dtwnxv93afthrg6gcv48r3few4h2y3v0rs768fwtjxtmw8jussr8tdn",
+          "value": 500.0
+        },
+        {
+          "address": "bc1qyyz2ceem68nnra9g6vqzjnsyv72hxeawzddqyseadknxgct9ca5slr908j",
+          "value": 795.9993294
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
       "txid": "1c51560921151c4745ac060af229b3799189c572b48d830699c93692817c1949",
       "value_btc": 1014.15,
       "fee_btc": 0.000224,
@@ -7809,8 +7871,8 @@
           "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
         },
         "inflow_exchanges": {
-          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance",
-          "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": "Binance"
+          "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": "Binance",
+          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
         }
       }
     },
@@ -12859,8 +12921,8 @@
           "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
         },
         "inflow_exchanges": {
-          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance",
-          "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": "Binance"
+          "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": "Binance",
+          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
         }
       }
     },
@@ -69372,8 +69434,8 @@
           "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
         },
         "inflow_exchanges": {
-          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance",
-          "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": "Binance"
+          "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": "Binance",
+          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
         }
       }
     },
@@ -72562,8 +72624,8 @@
           "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
         },
         "inflow_exchanges": {
-          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance",
-          "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": "Binance"
+          "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": "Binance",
+          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
         }
       }
     },
@@ -103417,8 +103479,8 @@
     }
   ],
   "metadata": {
-    "last_collection": "2026-12-08T16:13:58.705234",
-    "total_collections": 6911,
-    "last_collection_found_new": 3
+    "last_collection": "2026-12-09T01:55:41.369065",
+    "total_collections": 6912,
+    "last_collection_found_new": 2
   }
 }
