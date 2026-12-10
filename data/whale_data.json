@@ -1,6 +1,41 @@
 {
   "whale_transactions": [
     {
+      "txid": "3e26472db1c8a3b537e55179aa0ba8282a42b245bf0bdaf24ae67cab09b4e7b4",
+      "value_btc": 1000.0,
+      "fee_btc": 5.1e-05,
+      "timestamp": "2026-12-10T03:43:17",
+      "vin_addresses": [
+        {
+          "address": "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7",
+          "value": 2049.9976056
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "bc1qhp7n555hk5mxlp3pz0347nzah8gazwe7wp5fjj",
+          "value": 500.0
+        },
+        {
+          "address": "bc1qhp7n555hk5mxlp3pz0347nzah8gazwe7wp5fjj",
+          "value": 500.0
+        },
+        {
+          "address": "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7",
+          "value": 1049.9975546
+        }
+      ],
+      "classification": "mixed",
+      "exchange_details": {
+        "outflow_exchanges": {
+          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
+        },
+        "inflow_exchanges": {
+          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
+        }
+      }
+    },
+    {
       "txid": "d4174ff2dbcb72f12ba9072d1b3b51fcd06d0d92c99473387942971271a56e54",
       "value_btc": 211.01,
       "fee_btc": 0.000194,
@@ -103518,8 +103553,8 @@
     }
   ],
   "metadata": {
-    "last_collection": "2026-12-09T14:21:55.267642",
-    "total_collections": 6913,
+    "last_collection": "2026-12-10T05:09:45.422912",
+    "total_collections": 6914,
     "last_collection_found_new": 1
   }
 }
