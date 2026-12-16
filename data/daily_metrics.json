@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T15:06:02.255017",
+  "generated_at": "2026-12-16T22:36:44.917836",
   "total_days": 314,
   "daily_metrics": [
     {
       "date": "2026-12-16",
-      "whale_tx_count": 2,
-      "whale_tx_volume_btc": 820.0,
-      "avg_whale_fee_btc": 0.000574,
+      "whale_tx_count": 4,
+      "whale_tx_volume_btc": 1480.94,
+      "avg_whale_fee_btc": 0.000634,
       "max_whale_tx_btc": 500.0,
       "exchange_inflow_btc": 0.0,
       "exchange_outflow_btc": 0.0,
