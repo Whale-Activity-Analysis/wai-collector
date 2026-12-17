@@ -1,6 +1,92 @@
 {
   "whale_transactions": [
     {
+      "txid": "128ef7592753ed97985ae27c396e6e9e2d76203333c45985bfa020b25bd6b8a4",
+      "value_btc": 286.93,
+      "fee_btc": 0.000181,
+      "timestamp": "2026-12-17T23:22:54",
+      "vin_addresses": [
+        {
+          "address": "bc1q2trdzy7e8ewqwsfvetjnmwhz8s40f3kuy60mkw538r24z0w2hwqqp687rt",
+          "value": 286.925494
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "bc1qzlcvh2k3xs2jyzvya7xmx8l2ylpt259txy7wnd",
+          "value": 3.0
+        },
+        {
+          "address": "bc1quqd323vx6plxjdevscwfek5fexdk7frgua9cr5kw7x7zzhze3vmse6g4eh",
+          "value": 283.925313
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
+      "txid": "0ec374afc45797b697637f3d1093e0768f8eef1c404fa31832fad89b99ad4751",
+      "value_btc": 1000.0,
+      "fee_btc": 0.000164,
+      "timestamp": "2026-12-17T22:18:23",
+      "vin_addresses": [
+        {
+          "address": "bc1qn2958x4u527q30q0axpzake58g99tdh3sxepj33qem6p2cktf0fsry2ev5",
+          "value": 500.0
+        },
+        {
+          "address": "bc1q9rk3mm2t62haeu088r3c0trscukmy8mhpt5g3pmgn444n5stk4dq47g5e6",
+          "value": 500.0
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "bc1qvtw725d83aud7e65ez8mf0g8v8nn26efej9c9a02hs9d9zmfwzpss2c2n0",
+          "value": 50.0
+        },
+        {
+          "address": "bc1qzczw2rrs27syh2ktkledz0stqru895vgv0ddm4alanqp9m8yc20s3rrgrp",
+          "value": 50.0
+        },
+        {
+          "address": "bc1qf6nhtv2nlndp5kdclwmx2wx0mhxlu3ty8exv8aua9skxxndqcmsqkan2jp",
+          "value": 50.0
+        },
+        {
+          "address": "bc1qq9ujejkapzzj7ducgc6dctd0pzr5trlxhwyuzwz33hlcq9unucdsq7vuh9",
+          "value": 50.0
+        },
+        {
+          "address": "bc1qslj2wrgacr86w9zzkrcxwpw8elkncjp8t95takzu22kelscqgsyqthalyr",
+          "value": 50.0
+        },
+        {
+          "address": "bc1qxmuqutlwf5zskmaxz8e46c622fvd8jfnk9azmwtrrnrqyzclsevsjh2rj5",
+          "value": 50.0
+        },
+        {
+          "address": "bc1qksn7qhd2hc4gk48q4qa2e5yt8hejzfqk8z239zaky3vpuxlnqkks2v8fe6",
+          "value": 50.0
+        },
+        {
+          "address": "bc1qnf77fps52cwsv9c8302sdmy6s2u722vjl8r886lskpcfwck3uc2sufxu7k",
+          "value": 50.0
+        },
+        {
+          "address": "bc1qa3t7wfte352fjkgmnhxhv32s3u5v3ktvnag7qujtj5r0ump3077scsutuz",
+          "value": 50.0
+        },
+        {
+          "address": "bc1qsk8lpf69y9upx35jc078fmjll2kpv45dywyhwlukqeyq4hqn7yaqcc9ju6",
+          "value": 50.0
+        },
+        {
+          "address": "bc1qudaa3cw3027xevjv0w78clnnqphayhgyuravf8rtaprme3w5gk6sxxr280",
+          "value": 499.9998364
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
       "txid": "e9ffb15e55b528046887a5c67c32dab9cbbe3588b340785d65c909ba41832c0f",
       "value_btc": 600.0,
       "fee_btc": 0.000446,
@@ -105260,8 +105346,8 @@
     }
   ],
   "metadata": {
-    "last_collection": "2026-12-17T20:00:48.479623",
-    "total_collections": 6929,
-    "last_collection_found_new": 4
+    "last_collection": "2026-12-17T23:34:44.462462",
+    "total_collections": 6930,
+    "last_collection_found_new": 2
   }
 }
