@@ -1,6 +1,69 @@
 {
   "whale_transactions": [
     {
+      "txid": "e39da03af17f7c83f73ea4134bf44c977a00353ce0978aaa75178af4b6e9ff14",
+      "value_btc": 1999.2,
+      "fee_btc": 0.000124,
+      "timestamp": "2026-12-21T16:54:31",
+      "vin_addresses": [
+        {
+          "address": "bc1qa0nj4at97zhezexzedkapycz8xyfa2wn80usss",
+          "value": 300.24493264
+        },
+        {
+          "address": "bc1qa0nj4at97zhezexzedkapycz8xyfa2wn80usss",
+          "value": 300.24493264
+        },
+        {
+          "address": "bc1qa0nj4at97zhezexzedkapycz8xyfa2wn80usss",
+          "value": 299.88019225
+        },
+        {
+          "address": "bc1qa0nj4at97zhezexzedkapycz8xyfa2wn80usss",
+          "value": 299.88019225
+        },
+        {
+          "address": "bc1qa0nj4at97zhezexzedkapycz8xyfa2wn80usss",
+          "value": 299.88019225
+        },
+        {
+          "address": "bc1qa0nj4at97zhezexzedkapycz8xyfa2wn80usss",
+          "value": 255.94948634
+        },
+        {
+          "address": "bc1qa0nj4at97zhezexzedkapycz8xyfa2wn80usss",
+          "value": 101.1360057
+        },
+        {
+          "address": "bc1qa0nj4at97zhezexzedkapycz8xyfa2wn80usss",
+          "value": 74.21422581
+        },
+        {
+          "address": "bc1qa0nj4at97zhezexzedkapycz8xyfa2wn80usss",
+          "value": 67.7711218
+        },
+        {
+          "address": "bc1qa0nj4at97zhezexzedkapycz8xyfa2wn80usss",
+          "value": 0.001242
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "1LYhaUGjRARNF2nHit3vy9uLKbvxMffzpW",
+          "value": 333.97741397
+        },
+        {
+          "address": "3J7cUjBZxvGRCwFBz3q23zAsnhFfZrDSSU",
+          "value": 0.0011178
+        },
+        {
+          "address": "bc1qldujwxl5mpsqnrv482zlvh6gvn5ka9kqmzdd4c",
+          "value": 1665.22386771
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
       "txid": "26e0e6740c06c2c28a3afd9fd72fd15c1c964c98145adccfe08e55129d83dab9",
       "value_btc": 269.4,
       "fee_btc": 0.000124,
@@ -7023,8 +7086,8 @@
           "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex"
         },
         "inflow_exchanges": {
-          "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex",
-          "3JZq4atUahhuA9rLhXLMhhTo133J9rF97j": "Bitfinex"
+          "3JZq4atUahhuA9rLhXLMhhTo133J9rF97j": "Bitfinex",
+          "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex"
         }
       }
     },
@@ -106202,8 +106265,8 @@
     }
   ],
   "metadata": {
-    "last_collection": "2026-12-21T08:26:35.133539",
-    "total_collections": 6947,
+    "last_collection": "2026-12-21T18:07:00.140615",
+    "total_collections": 6948,
     "last_collection_found_new": 1
   }
 }
