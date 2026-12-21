@@ -17573,8 +17573,8 @@
           "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate"
         },
         "inflow_exchanges": {
-          "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate",
-          "1G47mSr3oANXMafVrR8UC4pzV7FEAzo3r9": "Gate"
+          "1G47mSr3oANXMafVrR8UC4pzV7FEAzo3r9": "Gate",
+          "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate"
         }
       }
     },
@@ -106171,8 +106171,8 @@
     }
   ],
   "metadata": {
-    "last_collection": "2026-12-20T22:50:47.038712",
-    "total_collections": 6945,
+    "last_collection": "2026-12-21T01:50:28.788312",
+    "total_collections": 6946,
     "last_collection_found_new": 0
   }
 }
