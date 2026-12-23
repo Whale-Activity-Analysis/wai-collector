@@ -1,6 +1,310 @@
 {
   "whale_transactions": [
     {
+      "txid": "ff0167d36a1c2864ee85dcf8ea3c6dfdd542f56eff22dc6a971df307ace759b5",
+      "value_btc": 15628.13,
+      "fee_btc": 0.000278,
+      "timestamp": "2026-12-23T13:40:58",
+      "vin_addresses": [
+        {
+          "address": "3LGnYgxPdhBrL9oKA3LEV7rU5XiAbG1Cex",
+          "value": 15628.12982072
+        },
+        {
+          "address": "3LGnYgxPdhBrL9oKA3LEV7rU5XiAbG1Cex",
+          "value": 0.00482072
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "38xqouTWz4vkrRBbECFqUpbv4a1U2JigBq",
+          "value": 15628.134
+        },
+        {
+          "address": "3LGnYgxPdhBrL9oKA3LEV7rU5XiAbG1Cex",
+          "value": 0.00036388
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
+      "txid": "d67cfff0a6692b1683d47786d3eb4d71bd56f8d701ba8efff1ae2779f54454fe",
+      "value_btc": 26138.39,
+      "fee_btc": 0.000179,
+      "timestamp": "2026-12-23T13:19:15",
+      "vin_addresses": [
+        {
+          "address": "35ePCez1ipn7dWb42Puz7J7rFAdkpEDC2H",
+          "value": 26138.39
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "343nEqqvK88kSEB7dU3d714Y2UPf9SVigz",
+          "value": 0.1
+        },
+        {
+          "address": "33KBCqwSQrw5P3ibrgk57GWdiksv89ec5K",
+          "value": 26138.28982072
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
+      "txid": "348355bbc92dbc712943db62489f09eb050902f7b4ecebae3149ae16c8b4dece",
+      "value_btc": 26138.39,
+      "fee_btc": 0.000573,
+      "timestamp": "2026-12-23T12:28:06",
+      "vin_addresses": [
+        {
+          "address": "39eYrpgAgDhp4tTjrSb1ppZ5kdAc1ikBYw",
+          "value": 26062.37524793
+        },
+        {
+          "address": "3M6XXpqUc8G8GuHYKQhjAWobo5aGpkdV7u",
+          "value": 75.0
+        },
+        {
+          "address": "3M6XXpqUc8G8GuHYKQhjAWobo5aGpkdV7u",
+          "value": 1.0
+        },
+        {
+          "address": "3M6XXpqUc8G8GuHYKQhjAWobo5aGpkdV7u",
+          "value": 0.0131
+        },
+        {
+          "address": "39eYrpgAgDhp4tTjrSb1ppZ5kdAc1ikBYw",
+          "value": 0.00852192
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "35ePCez1ipn7dWb42Puz7J7rFAdkpEDC2H",
+          "value": 26138.39
+        },
+        {
+          "address": "39eYrpgAgDhp4tTjrSb1ppZ5kdAc1ikBYw",
+          "value": 0.00629637
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
+      "txid": "e783d39c7b574c9dc26c74563c052a3cd05fa604bf6e584657c7e308f6ab905d",
+      "value_btc": 15628.23,
+      "fee_btc": 0.00491,
+      "timestamp": "2026-12-23T12:28:06",
+      "vin_addresses": [
+        {
+          "address": "3FsnCQKoqVESiKaXbtE3cgxrtCfGcq5aq8",
+          "value": 11792.05982072
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 2093.65707458
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 837.52413758
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 395.67273732
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 200.35720167
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 163.93498853
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 145.00010469
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.001208
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.001
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.001
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.001
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.001
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.001
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.001
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        },
+        {
+          "address": "3CEPCFAXw1ny5o8uRTWdvpekcJU1tYo6t2",
+          "value": 0.0005
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "3LGnYgxPdhBrL9oKA3LEV7rU5XiAbG1Cex",
+          "value": 15628.23
+        },
+        {
+          "address": "3FsnCQKoqVESiKaXbtE3cgxrtCfGcq5aq8",
+          "value": 0.00036341
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
       "txid": "65c1f5d8f368d209367af75b59a05021bc41978c48a501a963a71867973cbb43",
       "value_btc": 236.62,
       "fee_btc": 0.000229,
@@ -18272,8 +18576,8 @@
           "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate"
         },
         "inflow_exchanges": {
-          "1G47mSr3oANXMafVrR8UC4pzV7FEAzo3r9": "Gate",
-          "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate"
+          "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate",
+          "1G47mSr3oANXMafVrR8UC4pzV7FEAzo3r9": "Gate"
         }
       }
     },
@@ -106870,8 +107174,8 @@
     }
   ],
   "metadata": {
-    "last_collection": "2026-12-23T06:37:57.007651",
-    "total_collections": 6954,
-    "last_collection_found_new": 1
+    "last_collection": "2026-12-23T14:20:42.445009",
+    "total_collections": 6955,
+    "last_collection_found_new": 4
   }
 }
