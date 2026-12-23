@@ -1,6 +1,49 @@
 {
   "whale_transactions": [
     {
+      "txid": "65c1f5d8f368d209367af75b59a05021bc41978c48a501a963a71867973cbb43",
+      "value_btc": 236.62,
+      "fee_btc": 0.000229,
+      "timestamp": "2026-12-23T04:42:52",
+      "vin_addresses": [
+        {
+          "address": "3CdVzfAe6Aw9K4oSPYXC7BR1xLxCPkxAUs",
+          "value": 216.23094318
+        },
+        {
+          "address": "3CdVzfAe6Aw9K4oSPYXC7BR1xLxCPkxAUs",
+          "value": 20.84661723
+        },
+        {
+          "address": "3CdVzfAe6Aw9K4oSPYXC7BR1xLxCPkxAUs",
+          "value": 39.0108192
+        },
+        {
+          "address": "3CdVzfAe6Aw9K4oSPYXC7BR1xLxCPkxAUs",
+          "value": 4.48351083
+        },
+        {
+          "address": "3CdVzfAe6Aw9K4oSPYXC7BR1xLxCPkxAUs",
+          "value": 124.45119803
+        },
+        {
+          "address": "3CdVzfAe6Aw9K4oSPYXC7BR1xLxCPkxAUs",
+          "value": 152.1190106
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "324H9uyTV9bPgAVgmdJNxPKKKZmowk5CYq",
+          "value": 236.61979996
+        },
+        {
+          "address": "3CdVzfAe6Aw9K4oSPYXC7BR1xLxCPkxAUs",
+          "value": 320.52207036
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
       "txid": "5d29c1c7f2c3c182898d64d9875d3a3ed69fac607c72a7d152b897edd10ecaac",
       "value_btc": 40000.0,
       "fee_btc": 6.2e-05,
@@ -18229,8 +18272,8 @@
           "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate"
         },
         "inflow_exchanges": {
-          "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate",
-          "1G47mSr3oANXMafVrR8UC4pzV7FEAzo3r9": "Gate"
+          "1G47mSr3oANXMafVrR8UC4pzV7FEAzo3r9": "Gate",
+          "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate"
         }
       }
     },
@@ -106827,8 +106870,8 @@
     }
   ],
   "metadata": {
-    "last_collection": "2026-12-23T00:47:41.070305",
-    "total_collections": 6953,
-    "last_collection_found_new": 2
+    "last_collection": "2026-12-23T06:37:57.007651",
+    "total_collections": 6954,
+    "last_collection_found_new": 1
   }
 }
