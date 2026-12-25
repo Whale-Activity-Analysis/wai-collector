@@ -1,6 +1,41 @@
 {
   "whale_transactions": [
     {
+      "txid": "ceba7dd9b7843a2c667954c715d44479cd417aa9bd9ea7e70e36785bcfd6ad11",
+      "value_btc": 273.8,
+      "fee_btc": 0.000159,
+      "timestamp": "2026-12-25T23:19:47",
+      "vin_addresses": [
+        {
+          "address": "339eE2Psesw6UbEuHU1sZfnvVCtLA6DpLd",
+          "value": 62.4
+        },
+        {
+          "address": "339eE2Psesw6UbEuHU1sZfnvVCtLA6DpLd",
+          "value": 92.7
+        },
+        {
+          "address": "339eE2Psesw6UbEuHU1sZfnvVCtLA6DpLd",
+          "value": 58.2
+        },
+        {
+          "address": "339eE2Psesw6UbEuHU1sZfnvVCtLA6DpLd",
+          "value": 60.5
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "3CdVzfAe6Aw9K4oSPYXC7BR1xLxCPkxAUs",
+          "value": 31.29933512
+        },
+        {
+          "address": "324H9uyTV9bPgAVgmdJNxPKKKZmowk5CYq",
+          "value": 242.50050613
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
       "txid": "4aa94b0562526889e51515c08e5999bd76bbcb81c03feed903176b2044084f19",
       "value_btc": 38407.0,
       "fee_btc": 2.6e-05,
@@ -8407,8 +8442,8 @@
           "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex"
         },
         "inflow_exchanges": {
-          "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex",
-          "3JZq4atUahhuA9rLhXLMhhTo133J9rF97j": "Bitfinex"
+          "3JZq4atUahhuA9rLhXLMhhTo133J9rF97j": "Bitfinex",
+          "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex"
         }
       }
     },
@@ -18988,8 +19023,8 @@
           "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate"
         },
         "inflow_exchanges": {
-          "1G47mSr3oANXMafVrR8UC4pzV7FEAzo3r9": "Gate",
-          "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate"
+          "162bzZT2hJfv5Gm3ZmWfWfHJjCtMD6rHhw": "Gate",
+          "1G47mSr3oANXMafVrR8UC4pzV7FEAzo3r9": "Gate"
         }
       }
     },
@@ -107586,8 +107621,8 @@
     }
   ],
   "metadata": {
-    "last_collection": "2026-12-25T19:16:57.512054",
-    "total_collections": 6964,
-    "last_collection_found_new": 0
+    "last_collection": "2026-12-25T23:28:07.056711",
+    "total_collections": 6965,
+    "last_collection_found_new": 1
   }
 }
