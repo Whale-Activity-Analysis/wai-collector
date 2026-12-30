@@ -1,6 +1,57 @@
 {
   "whale_transactions": [
     {
+      "txid": "4eb2176c66a65410dc3edbda05150cb71c7edc4db43d1f1b33f2af14c2e27c5b",
+      "value_btc": 590.82,
+      "fee_btc": 0.000109,
+      "timestamp": "2026-12-30T16:27:05",
+      "vin_addresses": [
+        {
+          "address": "bc1qdzxp0ke8p47cy77wzk9x59nchu52q2u5cwlf6s",
+          "value": 226.41076363
+        },
+        {
+          "address": "bc1qdzxp0ke8p47cy77wzk9x59nchu52q2u5cwlf6s",
+          "value": 98.08302396
+        },
+        {
+          "address": "bc1qdzxp0ke8p47cy77wzk9x59nchu52q2u5cwlf6s",
+          "value": 92.84704217
+        },
+        {
+          "address": "bc1qdzxp0ke8p47cy77wzk9x59nchu52q2u5cwlf6s",
+          "value": 61.97422578
+        },
+        {
+          "address": "bc1qdzxp0ke8p47cy77wzk9x59nchu52q2u5cwlf6s",
+          "value": 57.83587905
+        },
+        {
+          "address": "bc1qdzxp0ke8p47cy77wzk9x59nchu52q2u5cwlf6s",
+          "value": 53.66353029
+        },
+        {
+          "address": "bc1qdzxp0ke8p47cy77wzk9x59nchu52q2u5cwlf6s",
+          "value": 0.0010935
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "1LYhaUGjRARNF2nHit3vy9uLKbvxMffzpW",
+          "value": 272.12463357
+        },
+        {
+          "address": "3J7cUjBZxvGRCwFBz3q23zAsnhFfZrDSSU",
+          "value": 0.00098415
+        },
+        {
+          "address": "bc1q7uhfyhtwu30qjemdcxaq5hzlldgludrgu7tpra",
+          "value": 318.68983131
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
       "txid": "0d927e2808c7fd592ff2277021f458e59d34183a2568a67b15083aef3a1fef87",
       "value_btc": 233.78,
       "fee_btc": 6.6e-05,
@@ -8964,8 +9015,8 @@
           "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex"
         },
         "inflow_exchanges": {
-          "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex",
-          "3JZq4atUahhuA9rLhXLMhhTo133J9rF97j": "Bitfinex"
+          "3JZq4atUahhuA9rLhXLMhhTo133J9rF97j": "Bitfinex",
+          "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex"
         }
       }
     },
@@ -108143,8 +108194,8 @@
     }
   ],
   "metadata": {
-    "last_collection": "2026-12-30T10:36:22.032666",
-    "total_collections": 6983,
-    "last_collection_found_new": 0
+    "last_collection": "2026-12-30T18:00:04.853131",
+    "total_collections": 6984,
+    "last_collection_found_new": 1
   }
 }
