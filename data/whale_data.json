@@ -1,6 +1,41 @@
 {
   "whale_transactions": [
     {
+      "txid": "0d927e2808c7fd592ff2277021f458e59d34183a2568a67b15083aef3a1fef87",
+      "value_btc": 233.78,
+      "fee_btc": 6.6e-05,
+      "timestamp": "2026-12-30T02:58:31",
+      "vin_addresses": [
+        {
+          "address": "bc1qjslqc6kyyjdp3gylf9g36a68238yzqkm95q3hz4745s6ac7x08usepy9ax",
+          "value": 67.7832974
+        },
+        {
+          "address": "bc1qa44cvx9rrq4eqp2283e0vatvgp2ymevhz647779cje6xqcjafexsnw8mj8",
+          "value": 58.0
+        },
+        {
+          "address": "bc1q66etmk5706vcudqdldyjhms8wvjs532haytf9zvy2lsts86hjjjsp4ta0s",
+          "value": 58.0
+        },
+        {
+          "address": "bc1qhyvex3uymw0hqh872pnx0xkhh78nstpe26zhkghy6a3fvz68z2fs8lz2gw",
+          "value": 50.0
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "34idt8m1xbScViPkC6qdvvXHfJxd4uYHh3",
+          "value": 193.999
+        },
+        {
+          "address": "bc1q3u3p7r2rzje08fesrykf5z68wtqvg6c5r5epcn8jjqnue0rvuunqjtwezf",
+          "value": 39.78423162
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
       "txid": "4434da60e0dff4337a973818d092102be67571cb94cc24aacbce95b22eed14e1",
       "value_btc": 500.0,
       "fee_btc": 0.000163,
@@ -108108,8 +108143,8 @@
     }
   ],
   "metadata": {
-    "last_collection": "2026-12-29T22:48:12.157499",
-    "total_collections": 6981,
-    "last_collection_found_new": 0
+    "last_collection": "2026-12-30T03:04:11.903980",
+    "total_collections": 6982,
+    "last_collection_found_new": 1
   }
 }
