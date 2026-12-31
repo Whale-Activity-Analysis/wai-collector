@@ -1,6 +1,80 @@
 {
   "whale_transactions": [
     {
+      "txid": "bbf89590974016dd85426000cd26a762fd85265fb4622bb5c7fef09f996adc75",
+      "value_btc": 2725.61,
+      "fee_btc": 7.5e-05,
+      "timestamp": "2026-12-31T18:18:14",
+      "vin_addresses": [
+        {
+          "address": "bc1qncvwh8t2adq5yrz77rt75q0j7nad2vgzrjktcd",
+          "value": 1929.45482582
+        },
+        {
+          "address": "bc1qncvwh8t2adq5yrz77rt75q0j7nad2vgzrjktcd",
+          "value": 347.71766483
+        },
+        {
+          "address": "bc1qncvwh8t2adq5yrz77rt75q0j7nad2vgzrjktcd",
+          "value": 161.38830102
+        },
+        {
+          "address": "bc1qncvwh8t2adq5yrz77rt75q0j7nad2vgzrjktcd",
+          "value": 151.50779933
+        },
+        {
+          "address": "bc1qncvwh8t2adq5yrz77rt75q0j7nad2vgzrjktcd",
+          "value": 135.53604346
+        },
+        {
+          "address": "bc1qncvwh8t2adq5yrz77rt75q0j7nad2vgzrjktcd",
+          "value": 0.0007524
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "3MqUP6G1daVS5YTD8fz3QgwjZortWwxXFd",
+          "value": 504.4364846
+        },
+        {
+          "address": "3J7cUjBZxvGRCwFBz3q23zAsnhFfZrDSSU",
+          "value": 0.00067716
+        },
+        {
+          "address": "bc1q4waymav59yk9mds5lsvq28u4a958w3m7pxxuy2",
+          "value": 2221.16814986
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
+      "txid": "3d3917b3c99788d8ebe61161c4ab124c9dbfa9f32f1240786f6e87be4df68f04",
+      "value_btc": 321.46,
+      "fee_btc": 1.6e-05,
+      "timestamp": "2026-12-31T17:43:43",
+      "vin_addresses": [
+        {
+          "address": "39YeLVizKpSxENY7vJgCDvQAEpWKzHSX6x",
+          "value": 321.399985
+        },
+        {
+          "address": "39YeLVizKpSxENY7vJgCDvQAEpWKzHSX6x",
+          "value": 0.064
+        }
+      ],
+      "vout_addresses": [
+        {
+          "address": "bc1qhzk98f6dtavfclqy5vmuvhdyvs2qaaj8uqm8lh",
+          "value": 12.27
+        },
+        {
+          "address": "3MqUP6G1daVS5YTD8fz3QgwjZortWwxXFd",
+          "value": 309.1939694
+        }
+      ],
+      "classification": "unknown"
+    },
+    {
       "txid": "4eb2176c66a65410dc3edbda05150cb71c7edc4db43d1f1b33f2af14c2e27c5b",
       "value_btc": 590.82,
       "fee_btc": 0.000109,
@@ -9015,8 +9089,8 @@
           "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex"
         },
         "inflow_exchanges": {
-          "3JZq4atUahhuA9rLhXLMhhTo133J9rF97j": "Bitfinex",
-          "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex"
+          "1Kr6QSydW9bFQG1mXiPNNu6WpJGmUa9i1g": "Bitfinex",
+          "3JZq4atUahhuA9rLhXLMhhTo133J9rF97j": "Bitfinex"
         }
       }
     },
@@ -12586,8 +12660,8 @@
           "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
         },
         "inflow_exchanges": {
-          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance",
-          "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": "Binance"
+          "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": "Binance",
+          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
         }
       }
     },
@@ -17636,8 +17710,8 @@
           "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
         },
         "inflow_exchanges": {
-          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance",
-          "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": "Binance"
+          "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": "Binance",
+          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
         }
       }
     },
@@ -74149,8 +74223,8 @@
           "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
         },
         "inflow_exchanges": {
-          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance",
-          "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": "Binance"
+          "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": "Binance",
+          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
         }
       }
     },
@@ -77339,8 +77413,8 @@
           "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
         },
         "inflow_exchanges": {
-          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance",
-          "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": "Binance"
+          "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": "Binance",
+          "1Pzaqw98PeRfyHypfqyEgg5yycJRsENrE7": "Binance"
         }
       }
     },
@@ -108194,8 +108268,8 @@
     }
   ],
   "metadata": {
-    "last_collection": "2026-12-31T11:40:29.568804",
-    "total_collections": 6987,
-    "last_collection_found_new": 0
+    "last_collection": "2026-12-31T19:04:41.660257",
+    "total_collections": 6988,
+    "last_collection_found_new": 2
   }
 }
